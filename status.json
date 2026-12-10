@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T14:29:56.673Z",
+  "generated_at": "2026-12-10T05:13:41.821Z",
   "sites": {
     "totomantapsuper.icu": {
       "domain": "totomantapsuper.icu",
-      "checked_at": "2026-12-09T14:25:36.908Z",
+      "checked_at": "2026-12-10T05:09:34.337Z",
       "verdict": "site_down",
       "nodes": {
         "id1.node.check-host.net": {
@@ -34,7 +34,7 @@
     },
     "ittbangjago.online": {
       "domain": "ittbangjago.online",
-      "checked_at": "2026-12-09T14:26:11.777Z",
+      "checked_at": "2026-12-10T05:10:09.510Z",
       "verdict": "site_down",
       "nodes": {
         "id1.node.check-host.net": {
@@ -65,7 +65,7 @@
     },
     "totomantap.top": {
       "domain": "totomantap.top",
-      "checked_at": "2026-12-09T14:27:01.014Z",
+      "checked_at": "2026-12-10T05:10:45.029Z",
       "verdict": "site_down",
       "nodes": {
         "id1.node.check-host.net": {
@@ -96,7 +96,7 @@
     },
     "totomantapmaju.icu": {
       "domain": "totomantapmaju.icu",
-      "checked_at": "2026-12-09T14:27:35.975Z",
+      "checked_at": "2026-12-10T05:11:19.988Z",
       "verdict": "site_down",
       "nodes": {
         "id1.node.check-host.net": {
@@ -127,7 +127,7 @@
     },
     "imperialhokipaus.com": {
       "domain": "imperialhokipaus.com",
-      "checked_at": "2026-12-09T14:28:10.861Z",
+      "checked_at": "2026-12-10T05:11:55.428Z",
       "verdict": "site_down",
       "nodes": {
         "id1.node.check-host.net": {
@@ -158,7 +158,7 @@
     },
     "lenteraone.com": {
       "domain": "lenteraone.com",
-      "checked_at": "2026-12-09T14:28:46.152Z",
+      "checked_at": "2026-12-10T05:12:30.709Z",
       "verdict": "site_down",
       "nodes": {
         "id1.node.check-host.net": {
@@ -189,7 +189,7 @@
     },
     "datascienceriot.com": {
       "domain": "datascienceriot.com",
-      "checked_at": "2026-12-09T14:29:21.233Z",
+      "checked_at": "2026-12-10T05:13:05.804Z",
       "verdict": "site_down",
       "nodes": {
         "id1.node.check-host.net": {
@@ -220,7 +220,7 @@
     },
     "www.liputan6.com": {
       "domain": "www.liputan6.com",
-      "checked_at": "2026-12-09T14:29:55.673Z",
+      "checked_at": "2026-12-10T05:13:40.820Z",
       "verdict": "site_down",
       "nodes": {
         "id1.node.check-host.net": {
